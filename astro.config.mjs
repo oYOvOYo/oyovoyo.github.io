@@ -3,9 +3,9 @@ import starlight from '@astrojs/starlight';
 
 // Central site metadata. Change these values first when cloning this project
 // into a new personal blog.
-const siteUrl = 'https://blog.jskyzero.com';
+const siteUrl = 'https://oyovoyo.github.io';
 const siteTitle = "jskyzero's blog";
-const repositoryUrl = 'https://github.com/jskyzero/blog.jskyzero.com';
+const repositoryUrl = 'https://github.com/oYOvOYo/oYOvOYo.github.io';
 
 export default defineConfig({
   site: siteUrl,
